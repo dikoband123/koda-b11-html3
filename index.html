@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tampilan formulir untuk survey perokok">
+  <title>Survey Perokok</title>
+</head>
+
+<body>
+  <form>
+    <div>
+      <div>
+        <label for="name">Siapa nama anda?</label>
+      </div>
+      <input type="number" name="name" id="name">
+    </div>
+    <div>
+      <div>
+        <label for="age">Berapa umur anda?</label>
+      </div>
+      <input type="text" name="age" id="age">
+    </div>
+    <div>
+      <div>
+        <label>Apa jenis kelamin anda?</label>
+      </div>
+      <input type="radio" id="gender1" name="gender" value="l">
+      <label for="gender1">Laki-laki</label>
+      <input type="radio" id="gender2" name="gender" value="p">
+      <label for="gender2">Perempuan</label>
+    </div>
+    <div>
+      <div>
+        <label>Apakah anda perokok?</label>
+      </div>
+      <input type="radio" id="yes" name="yes-or-no" value="yes">
+      <label for="yes">Ya</label>
+      <input type="radio" id="no" name="yes-or-no" value="no">
+      <label for="no">Tidak</label>
+    </div>
+    <div>
+      <div>
+        <label>Jika anda perokok, rokok apa yang anda pernah coba?</label>
+      </div>
+      <div>
+        <input type="checkbox" name="gg-filter" id="gg-filter">
+        <label for="gg-filter">Gudang Garam Filter</label>
+      </div>
+      <div>
+        <input type="checkbox" name="lucky-strike" id="lucky-strike">
+        <label for="lucky-strike">Lucky Strike</label>
+      </div>
+      <div>
+        <input type="checkbox" name="marlboro" id="marlboro">
+        <label for="marlboro">Marlboro</label>
+      </div>
+      <input type="checkbox" name="esse" id="esse">
+      <label for="esse">Esse</label>
+    </div>
+  </form>
+</body>
+
+</html>
