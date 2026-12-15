@@ -10,9 +10,6 @@ Aplikasi web sederhana untuk menampilkan formulir survey kebiasaan merokok dan h
 - Halaman hasil survey
 - Navigasi antara halaman formulir dan hasil
 
-## Teknologi
-
-- HTML
 
 ## Cara Menjalankan
 
